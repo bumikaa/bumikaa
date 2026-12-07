@@ -1,25 +1,12 @@
-# Bumikaa V
+<h3 align="center">A passionate frontend developer from India</h3>
 
-**B.Tech Computer Science and Engineering Student | Software Development | AI & Machine Learning**
+<h3 align="left">Connect with me:</h3>
+<p align="left">
+</p>
 
-I am a second-year B.Tech Computer Science and Engineering student at K L University, with an interest in software development, artificial intelligence, and building practical technology solutions.
+<h3 align="left">Languages and Tools:</h3>
+<p align="left"> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://cloud.google.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.jenkins.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="jenkins" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> </p>
 
-I enjoy learning through hands-on projects, exploring emerging technologies, participating in hackathons, and collaborating with developer communities.
+<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=bumikaa&show_icons=true&locale=en&layout=compact" alt="bumikaa" /></p>
 
-- 🔭 **Currently working on:** Software development and AI/ML projects.
-- 🌱 **Currently learning:** Data Structures and Algorithms, Java, Python, and modern web development.
-- 👯 **Looking to collaborate on:** Open-source projects, AI/ML applications, and software development initiatives.
-- 🤝 **Interested in:** Problem-solving, research, emerging technologies, and developer communities.
-- 💬 **Areas of interest:** Java, programming, AI/ML, and web development.
-- 📫 **Connect with me:** [LinkedIn](https://www.linkedin.com/in/bumikaa/) | [GitHub](https://github.com/bumikaa)
-
-### Technical Interests
-Java · Python · C · Machine Learning · React · Web Development · Open Source
-
-### Communities
-- Google Student Ambassador 2026
-- Google Developer Groups (GDG), KLU
-- AWS Community, KLU
-- KL-CIIE
-
-*Learning continuously. Building thoughtfully. Growing through collaboration.*
+<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=bumikaa&show_icons=true&locale=en" alt="bumikaa" /></p>
