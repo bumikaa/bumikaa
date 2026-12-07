@@ -1,4 +1,4 @@
-<h2 data-importer="text" align="left">Hi 👋! My name is ... and I'm a ..., from ....</h2>
+<h2 data-importer="text" align="left">Hi, I'm Bumikaa V 👋<br><br>B.Tech CSE Student | Software Development | AI & Machine Learning</h2>
 
 ###
 
