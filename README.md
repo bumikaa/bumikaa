@@ -1,4 +1,3 @@
-Replace your current `README.md` with this:
 
 ```html
 <h2 align="left">Hi, I'm Bumikaa V 👋<br><br>B.Tech CSE Student | Software Development | AI & Machine Learning</h2>
