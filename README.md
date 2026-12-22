@@ -33,13 +33,10 @@ Building technology that solves real-world problems. CS undergrad at KL Universi
 <br/>
 
 <div align="left">
-  <a href="YOUR_DISCORD_LINK" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Discord&logo=discord&label=&color=7289DA&logoColor=white&labelColor=&style=for-the-badge" height="28" alt="discord logo" />
-  </a>
-  <a href="mailto:bumikaa@example.com" target="_blank">
+  <a href="mailto:bumikaa2007@gmail.com" target="_blank">
     <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="28" alt="gmail logo" />
   </a>
-  <a href="https://linkedin.com/in/bumikaa-v" target="_blank">
+  <a href="https://img.shields.io/badge/LinkedIn-bumikaa-2A2D38?style=for-the-badge&logo=linkedin&logoColor=E87A9A)](https://www.linkedin.com/in/bumikaa/" target="_blank">
     <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="28" alt="linkedin logo" />
   </a>
 </div>
