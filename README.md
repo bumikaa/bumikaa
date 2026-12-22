@@ -1,19 +1,16 @@
-<h2 data-importer="text" align="left">Hi, I'm Bumikaa V 👋<br><br>B.Tech CSE Student | Software Development | AI & Machine Learning</h2>
+# Hi, I'm Bumikaa V 👋
 
-###
+**Computer Science Engineering Student | Developer | AI Enthusiast | Open Source Learner**
 
-<div data-importer="stats" align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=bumikaa&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false" height="150" alt="stats graph" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=bumikaa&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false" height="150" alt="languages graph" />
-</div>
+Building technology that solves real-world problems. CS undergrad at KL University focused on software engineering, DSA, Java, React, and ML, while actively contributing to campus tech communities.
 
-###
+---
 
-<img data-importer="image" align="right" height="150" src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExeXdjYWdrOGJlbjVjZGdkZnBxYmVvczdxenV6cXZveW56eWlmeHI2dCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/du3J3cXyzhj75IOgvA/giphy.gif"  />
+### 🛠️ Technologies & Tools
 
-###
+<img align="right" width="160" src="PASTE_YOUR_CURRENT_GITHUB_GIF_URL_HERE" alt="GitHub Octocat GIF" />
 
-<div data-importer="techs" align="left">
+<div align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="30" alt="javascript logo"  />
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="30" alt="typescript logo"  />
@@ -33,22 +30,27 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/google/google-original.svg" height="30" alt="google logo"  />
 </div>
 
-###
+<br/>
 
-<div data-importer="socials" align="left">
-  <img src="https://img.shields.io/static/v1?message=Discord&logo=discord&label=&color=7289DA&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="discord logo"  />
-  <a href="bumikaa2007@gmail.com" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="gmail logo"  />
+<div align="left">
+  <a href="YOUR_DISCORD_LINK" target="_blank">
+    <img src="https://img.shields.io/static/v1?message=Discord&logo=discord&label=&color=7289DA&logoColor=white&labelColor=&style=for-the-badge" height="28" alt="discord logo" />
   </a>
-  <a href="https://www.linkedin.com/in/bumikaa/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="linkedin logo"  />
+  <a href="mailto:bumikaa@example.com" target="_blank">
+    <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="28" alt="gmail logo" />
+  </a>
+  <a href="https://linkedin.com/in/bumikaa-v" target="_blank">
+    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="28" alt="linkedin logo" />
   </a>
 </div>
 
-###
+<br clear="right"/>
 
-<br clear="both">
+---
 
-<img data-importer="snake" src="https://github-readme-streak-stats.herokuapp.com/?user=bumikaa&theme=dracula" alt="GitHub Streak" />
+### 📊 GitHub Stats
 
-###
+<div align="left">
+  <img src="https://github-readme-stats.vercel.app/api?username=bumikaa&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false" height="150" alt="stats graph"  />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=bumikaa&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false" height="150" alt="languages graph"  />
+</div>
