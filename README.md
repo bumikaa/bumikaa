@@ -1,61 +1,62 @@
 # Hi, I'm Bumikaa V 👋
 
-**Computer Science Engineering Student | Developer | AI Enthusiast | Open Source Learner**
+### Computer Science Engineering Student | Developer | AI Enthusiast | Open Source Learner
 
-Building technology that solves real-world problems. CS undergrad at KL University focused on software engineering, DSA, Java, React, and ML, while actively contributing to campus tech communities.
+Building technology that solves real-world problems. CS undergrad at **KL University** (2025–2029) focused on software engineering, DSA, Java, React, and Machine Learning, while actively contributing to campus tech communities and serving as a **Google Student Ambassador '26**.
 
 ---
 
 ### 🛠️ Technologies & Tools
 
-<img align="right" width="160" src="https://octodex.github.com/images/mona-the-rivetertocat.png" alt="GitHub Octocat" />
+<p align="left">
+  <img src="https://githubusercontent.com" alt="Java" width="36" height="36"/>&nbsp;&nbsp;
+  <img src="https://githubusercontent.com" alt="Python" width="36" height="36"/>&nbsp;&nbsp;
+  <img src="https://githubusercontent.com" alt="C" width="36" height="36"/>&nbsp;&nbsp;
+  <img src="https://githubusercontent.com" alt="JavaScript" width="36" height="36"/>&nbsp;&nbsp;
+  <img src="https://githubusercontent.com" alt="TypeScript" width="36" height="36"/>&nbsp;&nbsp;
+  <img src="https://githubusercontent.com" alt="React" width="36" height="36"/>&nbsp;&nbsp;
+  <img src="https://githubusercontent.com" alt="HTML5" width="36" height="36"/>&nbsp;&nbsp;
+  <img src="https://githubusercontent.com" alt="CSS3" width="36" height="36"/>&nbsp;&nbsp;
+  <img src="https://githubusercontent.com" alt="FastAPI" width="36" height="36"/>&nbsp;&nbsp;
+  <img src="https://githubusercontent.com" alt="Flask" width="36" height="36"/>&nbsp;&nbsp;
+  <img src="https://githubusercontent.com" alt="SQLite" width="36" height="36"/>&nbsp;&nbsp;
+  <img src="https://githubusercontent.com" alt="Git" width="36" height="36"/>&nbsp;&nbsp;
+  <img src="https://githubusercontent.com" alt="Figma" width="36" height="36"/>
+</p>
 
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="30" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="30" alt="typescript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="30" alt="react logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="30" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="30" alt="css3 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="30" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/canva/canva-original.svg" height="30" alt="canva logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" height="30" alt="figma logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/google/google-original.svg" height="30" alt="google logo"  />
-</div>
-
-<br/>
-
-<div align="left">
-  <a href="YOUR_DISCORD_LINK" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Discord&logo=discord&label=&color=7289DA&logoColor=white&labelColor=&style=for-the-badge" height="28" alt="discord logo" />
+<p align="left">
+  <a href="mailto:bumikaa2007@gmail.com">
+    <img src="https://shields.io" alt="Gmail"/>
   </a>
-  <a href="mailto:bumikaa@example.com" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="28" alt="gmail logo" />
+  <a href="https://www.linkedin.com/in/bumikaa/">
+    <img src="https://shields.io" alt="LinkedIn"/>
   </a>
-  <a href="https://linkedin.com/in/bumikaa-v" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="28" alt="linkedin logo" />
+  <a href="https://github.com/bumikaa">
+    <img src="https://shields.io" alt="GitHub"/>
   </a>
-</div>
+</p>
 
-<br clear="right"/>
+---
+
+### 🚀 Featured Projects
+
+* **[MaternaTrace AI](https://github.com/bumikaa)** — Machine learning system predicting Low or Normal birth-weight risk categories from maternal health data using Logistic Regression, Random Forest, and XGBoost integrated into a Flask API and web interface.
+* **[CampusConnect](https://github.com/bumikaa)** — Full-stack campus parcel management and missed-delivery recovery platform built with React, TypeScript, FastAPI, Python, and SQLite.
+* **[Network Log Analyser](https://github.com/bumikaa)** — Modular Core Java CLI tool that extracts system Wi-Fi interface data, analyzes network usage patterns, and detects connectivity anomalies.
 
 ---
 
 ### 📊 GitHub Stats
 
-<div align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=bumikaa&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false" height="150" alt="stats graph"  />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=bumikaa&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false" height="150" alt="languages graph"  />
+<p align="center">
+  <img height="175" src="https://vercel.app" alt="Bumikaa's GitHub Stats" />
+  <img height="175" src="https://vercel.app" alt="Most Used Languages" />
+</p>
 
-  ---
+<p align="center">
+  <img src="https://demolab.com" alt="GitHub Streak" />
+</p>
 
-### 📅 Contribution Graph
-
-[![GitHub Activity Graph](https://workers.dev)](https://github.com/ashutosh00710/github-readme-activity-graph)
+<div align="center">
+  <img src="https://githubusercontent.com" alt="Blue Contribution Grid" />
+</div>
