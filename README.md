@@ -36,9 +36,9 @@ Building technology that solves real-world problems. CS undergrad at KL Universi
   <a href="mailto:bumikaa2007@gmail.com" target="_blank">
     <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="28" alt="gmail logo" />
   </a>
-  <a href="https://img.shields.io/badge/LinkedIn-bumikaa-2A2D38?style=for-the-badge&logo=linkedin&logoColor=E87A9A)]([https://www.linkedin.com/in/bumikaa/](https://www.linkedin.com/in/bumikaa/)" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="28" alt="linkedin logo" />
-  </a>
+  <a href="https://www.linkedin.com/in/bumikaa/" target="_blank">
+  <img src="https://img.shields.io/badge/LinkedIn-bumikaa-2A2D38?style=for-the-badge&logo=linkedin&logoColor=E87A9A" alt="LinkedIn" />
+</a>
 </div>
 
 <br clear="right"/>
