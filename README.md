@@ -61,10 +61,6 @@ Building technology that solves real-world problems. CS undergrad at KL Universi
 ---
 
 ### 📅 Contribution Graph
-### 📅 Contribution Graph
+## 📅 Contribution Graph
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bumikaa/bumikaa/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/bumikaa/bumikaa/output/github-contribution-grid-snake.svg" />
-  <img alt="github-snake" src="https://raw.githubusercontent.com/bumikaa/bumikaa/output/github-contribution-grid-snake.svg" />
-</picture>
+[![Bumikaa's GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=bumikaa&bg_color=2A2D38&color=E87A9A&line=E87A9A&point=FFFFFF&area=true&hide_border=true)](https://github.com/bumikaa/bumikaa)
