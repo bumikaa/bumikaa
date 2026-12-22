@@ -56,9 +56,10 @@ Building technology that solves real-world problems. CS undergrad at KL Universi
 </div>
 
 ---
+---
 
 ### 📅 Contribution Graph
 
 <div align="left">
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=bumikaa&theme=dracula&hide_border=true" width="100%" alt="GitHub Streak Stats" />
+  <img src="https://ghchart.rshah.org/7c3aed/bumikaa" width="100%" alt="Bumikaa's GitHub Contribution Chart" />
 </div>
