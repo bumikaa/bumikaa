@@ -8,7 +8,9 @@ Building technology that solves real-world problems. CS undergrad at KL Universi
 
 ### 🛠️ Technologies & Tools
 
-<img align="right" width="160" src="[https://octodex.github.com/images/mona-the-rivetertocat.png](https://user-images.githubusercontent.com/74038190/212257468-1e9a91f1-b626-4baa-b15d-5c385dfa7ed2.gif)" alt="GitHub Octocat" />
+<div align="center">
+  <img src="https://user-images.githubusercontent.com/74038190/212257468-1e9a91f1-b626-4baa-b15d-5c385dfa7ed2.gif" width="100" alt="GitHub Octocat" />
+</div>
 
 <div align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="30" alt="javascript logo" />
