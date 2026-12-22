@@ -58,4 +58,4 @@ Building technology that solves real-world problems. CS undergrad at KL Universi
 
 ### 📅 Contribution Graph
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=bumikaa&theme=dracula" width="100%" alt="Contribution graph" />
+[![GitHub Activity Graph](https://workers.dev)](https://github.com/ashutosh00710/github-readme-activity-graph)
