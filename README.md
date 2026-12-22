@@ -61,6 +61,10 @@ Building technology that solves real-world problems. CS undergrad at KL Universi
 ---
 
 ### 📅 Contribution Graph
-outputs: |
-            dist/github-contribution-grid-snake.svg?color_snake=#E87A9A&color_dots=#2F323E,#6B6D75,#a85d78,#d46b8c,#E87A9A
-            dist/github-contribution-grid-snake-dark.svg?color_snake=#E87A9A&color_dots=#2A2D38,#6B6D75,#a85d78,#d46b8c,#E87A9A
+### 📅 Contribution Graph
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bumikaa/bumikaa/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/bumikaa/bumikaa/output/github-contribution-grid-snake.svg" />
+  <img alt="github-snake" src="https://raw.githubusercontent.com/bumikaa/bumikaa/output/github-contribution-grid-snake.svg" />
+</picture>
