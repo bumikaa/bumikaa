@@ -58,8 +58,10 @@ Building technology that solves real-world problems. CS undergrad at KL Universi
 ---
 ---
 
+---
+
 ### 📅 Contribution Graph
 
 <div align="left">
-  <img src="https://ghchart.rshah.org/7c3aed/bumikaa" width="100%" alt="Bumikaa's GitHub Contribution Chart" />
+  <img src="https://ghchart.rshah.org/6f42c1/bumikaa" width="100%" alt="Bumikaa's GitHub Contribution Chart" />
 </div>
