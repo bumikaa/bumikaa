@@ -58,8 +58,6 @@ Building technology that solves real-world problems. CS undergrad at KL Universi
 ---
 
 ---
-## 📅 Contribution Graph
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=bumikaa&theme=tokyonight&hide_border=true&background=2A2D38&ring=E87A9A&fire=E87A9A&currStreakLabel=E87A9A)](https://github.com/bumikaa)
 
 
