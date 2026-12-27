@@ -50,8 +50,9 @@ Building technology that solves real-world problems. CS undergrad at KL Universi
 ### 📊 GitHub Stats
 
 <div align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=bumikaa&show_icons=true&include_all_commits=true&theme=dracula&hide_border=false" height="150" alt="stats graph" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bumikaa&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false" height="150" alt="languages graph" />
+  <img src="https://streak-stats.demolab.com?user=bumikaa&theme=dracula&hide_border=false" height="150" alt="streak stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=bumikaa&theme=dracula" height="150" alt="languages graph" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=bumikaa&theme=dracula" height="150" alt="stats graph" />
 </div>
 
 ---
